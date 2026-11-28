@@ -17,7 +17,7 @@
 <nav class="nav">
   <div class="wrap">
     <a href="index.html" class="brand"><img src="icons/logo_mark.png" alt=""><span>Quick<b>Manager</b></span></a>
-    <a href="changelog.html" class="ver-pill" data-qm-version title="See what changed in each version">v2.0.7</a>
+    <a href="changelog.html" class="ver-pill" data-qm-version title="See what changed in each version">v2.0.9</a>
     <div class="nav-links">
       <a href="index.html#autosub">Autosub</a>
       <a href="features.html">Features</a>
@@ -41,8 +41,61 @@
   <div class="notepad">
     <div class="bar"><i></i><i></i><i></i><em>changelog.txt</em></div>
     <div class="body">
+      <article class="release" id="v2.0.9">
+        <h2>Version 2.0.9<span class="latest">LATEST</span></h2>
+        <pre>Championship odds for every league, and the Trade Simulator now shows what a deal does for your playoff run.
+
+<b>NEW</b>
+Power Rankings now shows how often each team wins the championship, next to its playoff odds. Every simulated season plays out the playoff bracket from the seeds it produced, and each playoff game goes to the team whose best projected lineup that week is likelier to outscore the other.
+
+Once a league's playoffs start, Power Rankings reads the real bracket from Sleeper. Games already played stay decided and the rest are simulated. Your own title chances show at the top, and teams that are out show 0%. In leagues with two week rounds, points scored in the first week count toward the second.
+
+The Standings tab shows each league's playoff bracket once its playoffs start, with the points scored in every game and the consolation bracket under it. The regular season standings stay below, just like on Sleeper.
+
+The Trade Simulator shows two new numbers: your title odds before and after the trade, and your best lineup's projected points across the playoff weeks. For a team that is already safely in, these are the numbers that matter.
+
+<b>FIXED</b>
+Playoff odds from the regular season no longer stay attached to a league once its playoffs start. The Player Portfolio was still marking those leagues as live or dead from old numbers.
+
+On the Matchups tab, a team with no game in a playoff week was told its week had not been scheduled yet. It now says the team has a first round bye or is out of the bracket.
+
+<b>CHANGED</b>
+In the Power Rankings positional breakdown, top contributors now show "pts" after their points. Before, a quarterback's line read "QB 101", which looked like a ranking. In the depth adjusted view, the explanation now says contributor points are before the injury adjustment, which is why one starter can show more than his slot's total.
+
+Run Power Rankings again after updating to see the new numbers.</pre>
+      </article>
+      <article class="release" id="v2.0.8">
+        <h2>Version 2.0.8</h2>
+        <pre>Better lineups in IDP leagues, and changes on Sleeper only show as done once Sleeper confirms them.
+
+<b>FIXED</b>
+In IDP leagues, a defender listed at two positions (DL and LB, for example) could be put in the wrong slot. If he was the only player who could play LB, that slot was left empty. The Lineup Optimizer, Optimize in Edit Lineup, Lineup Upgrades and Autosub now find the best lineup in these leagues.
+
+In leagues with both a W/R flex and a W/T flex, the optimizer could put your best receiver in the wrong flex and start a lineup a few points short of the best one. Fixed the same way. Power Rankings and the season simulation use the same lineup logic, so rosters in these leagues can rate slightly higher than before.
+
+Applying a move on the Gameday board no longer undoes a change you made in the Sleeper app after the board loaded. If your lineup changed on Sleeper in the meantime, the board tells you and shows fresh suggestions instead of writing over it.
+
+The Gameday board now suggests a bench player for any position he is listed at, not just his first one. Before, a DL/LB on your bench was never offered for an LB slot.
+
+In Edit Lineup, a player listed at two positions who was starting at his second one could have his slot saved as empty. That no longer happens.
+
+Waiver claims, bid edits, cancelled claims, drops in Edit Lineup, and accepting or declining a trade now wait for Sleeper to confirm before showing as done. Before, something Sleeper quietly refused could still show as successful, and a cancelled claim or answered trade could vanish from the screen while it was still live on Sleeper.
+
+The daily player update and the daily check for a new version of QuickManager now run once a day as they should. Using Sleeper kept resetting their timer, so if you left the dashboard open for Autosub they almost never ran.
+
+Turning Autosub off in the middle of a check could leave it running, and turning it off and back on quickly could start it twice. Both are fixed.
+
+Team names on traded draft picks in the trade editor now display as plain text.
+
+<b>CHANGED</b>
+The depth adjusted playoff odds in Power Rankings and the Trade Simulator now let bench players get hurt too. Before, a backup was always healthy when he was called on, so a roster with a big drop behind its starters looked deeper than it is. Those numbers can come down a little.
+
+The QuickManager toolbar icon shows a red ! when your Sleeper session has expired, instead of keeping its tick. Signing back in to Sleeper brings the tick back.
+
+The dashboard loads each week's projections once on startup instead of several times.</pre>
+      </article>
       <article class="release" id="v2.0.7">
-        <h2>Version 2.0.7<span class="latest">LATEST</span></h2>
+        <h2>Version 2.0.7</h2>
         <pre>Gameday now shows which players have already played, and the optimizer no longer tries changes Sleeper will not accept.
 
 <b>CHANGED</b>
