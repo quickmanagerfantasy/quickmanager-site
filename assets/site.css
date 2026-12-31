@@ -80,6 +80,9 @@ p { margin: 0; }
 .nav-links a:hover { color: var(--text); text-decoration: none; }
 .nav .btn { margin-left: 6px; }
 @media (max-width: 880px) { .nav-links { display: none; } .nav .btn { margin-left: auto; } }
+/* Logo, version and button together are wider than a phone, and the button ran
+   off the edge. The footer still links the changelog. */
+@media (max-width: 480px) { .nav .ver-pill { display: none; } }
 
 /* ---------- buttons ---------- */
 .btn {
